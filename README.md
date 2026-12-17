@@ -1,16 +1,33 @@
-# aplikasi_rafi
+# RafiApp
 
-A new Flutter project.
+Tugas mata kuliah Pemrograman Mobile (Sesi 5), dibuat dengan Flutter.
 
-## Getting Started
+## Fitur
 
-This project is a starting point for a Flutter application.
+Aplikasi satu layar dengan empat halaman yang bisa dibuka dari **Drawer** (menu samping) maupun **BottomNavigationBar**:
 
-A few resources to get you started if this is your first Flutter project:
+| Halaman | Isi |
+|---------|-----|
+| Home | Halaman utama |
+| About | Tentang aplikasi |
+| Biodata | Data mahasiswa |
+| Contact Me | Kontak |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Perpindahan halaman memakai `StatefulWidget` dan `setState`, tanpa route terpisah. Kode utama ada di `lib/main.dart`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara menjalankan
+
+Butuh Flutter SDK dengan Dart `^3.5.3`.
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Struktur
+
+```
+lib/main.dart            MyApp, HomeScreen (Drawer + BottomNavigationBar)
+test/widget_test.dart    widget test
+android/ ios/ web/ ...   folder platform bawaan Flutter
+```
